@@ -9,7 +9,7 @@ likelihood-based comparison, scientific plots and eight local stdio MCP tools.
 
 ## Install and test
 
-For the full English installation, Claude Desktop/MCP setup, input data formats, tool parameters and usage examples, see the [installation and user guide](docs/installation-usage.md).
+For the full English installation, Claude Desktop/MCP setup, input data formats, tool parameters and usage examples, see the [installation and user guide](docs/installation-usage.md). A Japanese usage guide is available at [docs/usage-ja.md](docs/usage-ja.md)（日本語の使い方ガイド）.
 
 Python 3.11+ is required. NumPy, SciPy, Matplotlib and the official MCP Python SDK
 stable 2.x line are the runtime dependencies.
